@@ -1,0 +1,287 @@
+
+.warehouse-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.page-heading h1 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  color: #172b4d;
+}
+
+.page-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.warehouse-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.warehouse-stat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+}
+
+.warehouse-stat > svg {
+  width: 25px;
+  height: 25px;
+  color: #2878d0;
+}
+
+.warehouse-stat span {
+  display: block;
+  color: #718096;
+  font-size: 13px;
+}
+
+.warehouse-stat strong {
+  display: block;
+  margin-top: 6px;
+  color: #172b4d;
+  font-size: 24px;
+}
+
+.warehouse-panel {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+}
+
+.warehouse-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.warehouse-panel-heading h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.warehouse-panel-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+.warehouse-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+}
+
+.warehouse-search svg {
+  color: #718096;
+}
+
+.warehouse-search input {
+  width: 220px;
+  border: none;
+  outline: none;
+  font-size: 13px;
+}
+
+.warehouse-table-wrapper {
+  overflow-x: auto;
+}
+
+.warehouse-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.warehouse-table th {
+  padding: 13px 12px;
+  background: #f5f7fa;
+  color: #64748b;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.warehouse-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #edf0f4;
+  color: #475569;
+}
+
+.warehouse-table td strong {
+  color: #1e3a5f;
+}
+
+.inspection-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.status-waiting {
+  background: #fff4d6;
+  color: #a66a00;
+}
+
+.status-passed {
+  background: #dcfce7;
+  color: #168044;
+}
+
+.status-defective {
+  background: #fee2e2;
+  color: #b42318;
+}
+
+.inspection-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid #d7e4f5;
+  border-radius: 7px;
+  background: #f0f6ff;
+  color: #2468b5;
+  cursor: pointer;
+}
+
+.warehouse-empty {
+  padding: 30px !important;
+  text-align: center;
+  color: #94a3b8 !important;
+}
+
+.warehouse-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #f3d99b;
+  border-radius: 10px;
+  background: #fffbeb;
+  color: #805b13;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.warehouse-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.warehouse-note p {
+  margin: 0;
+}
+
+.warehouse-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.warehouse-modal {
+  width: 100%;
+  max-width: 520px;
+  padding: 25px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.18);
+}
+
+.warehouse-modal h2 {
+  margin: 0 0 20px;
+  color: #172b4d;
+}
+
+.warehouse-modal p {
+  margin: 12px 0;
+  color: #475569;
+  font-size: 14px;
+}
+
+.inspection-warning {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff7e6;
+  color: #8a5a08;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.inspection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.inspection-actions button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.button-passed {
+  background: #dcfce7;
+  color: #168044;
+}
+
+.button-defective {
+  background: #fee2e2;
+  color: #b42318;
+}
+
+.button-cancel {
+  background: #edf0f4;
+  color: #475569;
+}
+
+@media (max-width: 900px) {
+  .warehouse-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .warehouse-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 550px) {
+  .warehouse-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .warehouse-search,
+  .warehouse-search input {
+    width: 100%;
+  }
+}

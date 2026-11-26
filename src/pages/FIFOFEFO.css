@@ -1,0 +1,313 @@
+
+.fifo-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  color: #1e293b;
+}
+
+.fifo-heading h1 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.fifo-heading p,
+.fifo-panel-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.fifo-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.fifo-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.fifo-stat-card > svg {
+  width: 27px;
+  height: 27px;
+  color: #2563eb;
+}
+
+.fifo-stat-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fifo-stat-card span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.fifo-stat-card strong {
+  font-size: 23px;
+}
+
+.fifo-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.fifo-method-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.fifo-method-card > svg {
+  color: #2563eb;
+  min-width: 24px;
+}
+
+.fifo-method-card h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.fifo-method-card p {
+  margin: 0;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.fifo-panel {
+  padding: 22px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.fifo-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.fifo-panel-header h2 {
+  margin: 0 0 7px;
+  font-size: 18px;
+}
+
+.fifo-method-select {
+  display: flex;
+  padding: 4px;
+  background: #f1f5f9;
+  border-radius: 9px;
+}
+
+.fifo-method-select button {
+  padding: 9px 17px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #475569;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fifo-method-select button.active {
+  background: #2563eb;
+  color: white;
+}
+
+.fifo-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  max-width: 390px;
+  margin-bottom: 18px;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #64748b;
+}
+
+.fifo-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 13px;
+}
+
+.fifo-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.fifo-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.fifo-table th,
+.fifo-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.fifo-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+}
+
+.fifo-table td strong {
+  color: #1e293b;
+}
+
+.fifo-eligible {
+  padding: 5px 9px;
+  background: #dcfce7;
+  color: #15803d;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.fifo-empty {
+  padding: 30px !important;
+  color: #64748b;
+  text-align: center !important;
+}
+
+.fifo-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 13px;
+  background: #fff7ed;
+  border-radius: 8px;
+  color: #9a3412;
+}
+
+.fifo-note svg {
+  min-width: 19px;
+}
+
+.fifo-note p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.fifo-export-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 14px;
+}
+
+.fifo-export-form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fifo-export-form label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.fifo-export-form select,
+.fifo-export-form input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  outline: none;
+}
+
+.fifo-export-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 17px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fifo-export-form button:hover {
+  background: #1d4ed8;
+}
+
+.fifo-available-info {
+  margin: 17px 0 0;
+  color: #475569;
+  font-size: 13px;
+}
+
+.fifo-message {
+  margin-top: 14px;
+  padding: 13px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  color: #1d4ed8;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1000px) {
+  .fifo-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fifo-export-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .fifo-export-form button {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .fifo-stats,
+  .fifo-methods,
+  .fifo-export-form {
+    grid-template-columns: 1fr;
+  }
+
+  .fifo-panel {
+    padding: 15px;
+  }
+
+  .fifo-panel-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

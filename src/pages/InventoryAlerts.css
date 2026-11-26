@@ -1,0 +1,252 @@
+
+/* =====================================
+   ABC MART - CẢNH BÁO HÀNG HÓA
+   ===================================== */
+
+.alerts-page {
+  padding: 24px;
+  color: #1e293b;
+}
+
+.alerts-heading {
+  margin-bottom: 24px;
+}
+
+.alerts-heading h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.alerts-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* THỐNG KÊ */
+
+.alerts-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.alerts-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.alerts-stat-card > svg {
+  width: 28px;
+  height: 28px;
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.alerts-stat-card span {
+  display: block;
+  margin-bottom: 6px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.alerts-stat-card strong {
+  font-size: 24px;
+  color: #0f172a;
+}
+
+/* KHUNG NỘI DUNG */
+
+.alerts-panel {
+  margin-bottom: 24px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.alerts-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.alerts-panel-heading h2 {
+  margin: 0 0 7px;
+  font-size: 19px;
+}
+
+.alerts-panel-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* TÌM KIẾM */
+
+.alerts-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 300px;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #64748b;
+}
+
+.alerts-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #1e293b;
+  font-size: 13px;
+}
+
+/* BỘ LỌC */
+
+.alerts-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 18px;
+}
+
+.alerts-filters button {
+  padding: 8px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: #fff;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.alerts-filters button:hover {
+  background: #f8fafc;
+}
+
+.alerts-filters button.active {
+  border-color: #2563eb;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+/* BẢNG CẢNH BÁO */
+
+.alerts-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.alerts-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.alerts-table th {
+  padding: 14px 12px;
+  background: #f8fafc;
+  color: #475569;
+  text-align: left;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.alerts-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.alerts-table td strong {
+  color: #0f172a;
+}
+
+/* NHÃN CẢNH BÁO */
+
+.alert-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.alert-status.near-expiry {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.alert-status.expired {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.alert-status.pending {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+/* TRẠNG THÁI TRỐNG */
+
+.alerts-empty-row {
+  padding: 30px !important;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.alerts-empty {
+  padding: 35px 15px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .alerts-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .alerts-page {
+    padding: 15px;
+  }
+
+  .alerts-heading h1 {
+    font-size: 21px;
+  }
+
+  .alerts-panel {
+    padding: 15px;
+  }
+
+  .alerts-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .alerts-search {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .alerts-stats {
+    grid-template-columns: 1fr;
+  }
+}

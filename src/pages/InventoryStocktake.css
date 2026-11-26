@@ -1,0 +1,329 @@
+
+.stocktake-page {
+  padding: 24px;
+  color: #1e293b;
+}
+
+.stocktake-heading {
+  margin-bottom: 24px;
+}
+
+.stocktake-heading h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.stocktake-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* THỐNG KÊ */
+
+.stocktake-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.stocktake-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.stocktake-stat-card > svg {
+  width: 28px;
+  height: 28px;
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.stocktake-stat-card span {
+  display: block;
+  margin-bottom: 6px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.stocktake-stat-card strong {
+  font-size: 24px;
+  color: #0f172a;
+}
+
+/* KHUNG NỘI DUNG */
+
+.stocktake-panel {
+  margin-bottom: 24px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.stocktake-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stocktake-panel-heading h2 {
+  margin: 0 0 7px;
+  font-size: 19px;
+}
+
+.stocktake-panel-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* TÌM KIẾM */
+
+.stocktake-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 300px;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #64748b;
+}
+
+.stocktake-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #1e293b;
+  font-size: 13px;
+}
+
+/* BẢNG */
+
+.stocktake-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.stocktake-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.stocktake-table th {
+  padding: 14px 12px;
+  background: #f8fafc;
+  color: #475569;
+  text-align: left;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.stocktake-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.stocktake-table td strong {
+  color: #0f172a;
+}
+
+.stocktake-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.stocktake-status.pending {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.stocktake-status.matched {
+  color: #047857;
+  background: #d1fae5;
+}
+
+.stocktake-status.different {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.stocktake-select-btn {
+  padding: 7px 13px;
+  border: none;
+  border-radius: 7px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.stocktake-select-btn:hover {
+  background: #dbeafe;
+}
+
+.stocktake-empty-row {
+  padding: 30px !important;
+  text-align: center;
+  color: #94a3b8;
+}
+
+/* FORM KIỂM KÊ */
+
+.stocktake-form-panel {
+  border-left: 4px solid #2563eb;
+}
+
+.stocktake-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.stocktake-detail-grid > div {
+  padding: 15px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.stocktake-detail-grid span {
+  display: block;
+  margin-bottom: 8px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.stocktake-detail-grid strong {
+  color: #0f172a;
+  font-size: 14px;
+}
+
+.stocktake-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  max-width: 400px;
+  margin-bottom: 18px;
+}
+
+.stocktake-input-group label {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.stocktake-input-group input {
+  padding: 11px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.stocktake-input-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.stocktake-confirm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.stocktake-confirm-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.stocktake-confirm-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.stocktake-message {
+  margin-top: 15px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 13px;
+}
+
+/* TRẠNG THÁI TRỐNG */
+
+.stocktake-empty {
+  padding: 35px 15px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .stocktake-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stocktake-detail-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .stocktake-page {
+    padding: 15px;
+  }
+
+  .stocktake-heading h1 {
+    font-size: 21px;
+  }
+
+  .stocktake-panel {
+    padding: 15px;
+  }
+
+  .stocktake-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .stocktake-search {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .stocktake-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stocktake-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

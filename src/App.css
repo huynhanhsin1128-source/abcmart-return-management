@@ -1,0 +1,109 @@
+
+/* =========================================
+   ABC MART - ADMIN SYSTEM
+   APP CSS
+   ========================================= */
+
+/* RESET CƠ BẢN */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================
+   RETURN QR CODE
+   ========================================= */
+
+.return-qr-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.return-qr-test {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  color: #1e293b;
+  text-align: center;
+}
+
+.return-qr-test h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.return-qr-test p {
+  margin: 0;
+  font-size: 14px;
+  color: #475569;
+}
+
+.return-qr-test svg {
+  display: block;
+  width: 200px;
+  height: 200px;
+  max-width: 100%;
+}
+
+/* NÚT TẢI QR */
+.return-qr-test button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.return-qr-test button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 768px) {
+  .return-qr-section {
+    padding: 10px;
+  }
+
+  .return-qr-test {
+    padding: 14px;
+  }
+
+  .return-qr-test svg {
+    width: 180px;
+    height: 180px;
+  }
+}
